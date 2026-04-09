@@ -1,0 +1,5 @@
+[kit]
+name = "SFML"
+description = "Simple and Fast Multimedia Library for game programming"
+git_url = "https://github.com/SFML/SFML.git"
+links = ["SFML::Graphics", "SFML::Window", "SFML::System", "SFML::Audio"]
